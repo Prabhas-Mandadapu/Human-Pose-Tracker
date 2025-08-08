@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Human-Pose-Tracker</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose@0.5/pose.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Real-Time Pose Tracker </h1>
+    <p>
+      This is a fun little project by Prabhas Mandadapu.
+      Your camera feed will be used to detect <em>33 key points</em> on your body
+      like your shoulders, elbows, knees etc and connect them to create a live
+      stick-figure overlay. Try moving, dancing, or even striking a yoga pose!
+    </p>
+  </header>
+
+  <main>
+    <div id="container">
+      <div id="status">Setting up your camera...</div>
+      <div id="watermark">Prabhas Mandadapu</div>
+      <video id="video" autoplay playsinline muted width="640" height="480" style="display:none;"></video>
+      <canvas id="output" width="640" height="480"></canvas>
+    </div>
+  </main>
+
+  <footer>
+    Prabhas Mandadapu
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
